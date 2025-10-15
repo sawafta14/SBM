@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tubas</title>
+  
+ <link rel="stylesheet" href="dist/css/app.css"> 
+ <style>
+  .error-msg{color:#dc3545;font-size:14px;margin-top:6px}
+  .is-invalid{border:1px solid #dc3545 !important; background:#fff6f6}
+</style>
+
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">Tubas</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="mainNav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#history">History</a></li>
+          <li class="nav-item"><a class="nav-link" href="#landmarks">Landmarks</a></li>
+          <li class="nav-item"><a class="nav-link" href="#food">Cuisine</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="hero" >
+    <div class="container hero-content py-5">
+      <h2 class="h4 mb-2">Ancient City in Palestine</h2>
+      <h1 class="display-3 fw-bold m-0">Tubas</h1>
+    </div>
+  </section>
+
+  <!-- Welcome -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <h2 class="mb-3">Welcome to Tubas</h2>
+          <p class="lead mb-0">
+            Welcome to Tubas, the ancient city, of Langarilts located in the northeastern West Bank, Knlow for its rich history, cultural heritage, and scenic landscapes.
+          </p>
+        </div>
+        <div class="col-lg-6">
+          <img src="TubasWelcome.jpg" alt="Tubas" class="img-fluid rounded shadow-sm">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Culture (cards) -->
+  <section id="culture" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="mb-4">Tubas Culture</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 text-center p-3 shadow-sm">
+            <div class="icon mb-2">🌾</div>
+            <h3 class="h5">Agriculture</h3>
+            <p class="mb-0">Tubas is famous for its fertile land and diverse agriculture, producing wheat, olives, and vegetables that support the local economy.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center p-3 shadow-sm">
+            <div class="icon mb-2">🏞️</div>
+            <h3 class="h5">Nature & Landscape</h3>
+            <p class="mb-0">Surrounded by mountains and valleys, Tubas offers breathtaking views and natural beauty, making it a green jewel of northern Palestine.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center p-3 shadow-sm">
+            <div class="icon mb-2">👥</div>
+            <h3 class="h5">Community & Traditions</h3>
+            <p class="mb-0">The people of Tubas preserve strong traditions, hospitality, and cultural heritage that reflect resilience and pride in their identity.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cuisine (gallery as grid) -->
+  <section id="food" class="py-5">
+    <div class="container">
+      <h2 class="mb-4">Tubas Cuisine</h2>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3 gallery">
+        <div class="col"><a href="freekeh.html" class="gallery-item">🌾 Freekeh (Green Wheat)</a></div>
+        <div class="col"><a href="freekeh.html" class="gallery-item">🥣 Lentil Soup</a></div>
+        <div class="col"><a href="freekeh.html" class="gallery-item">🥛 Jameed (Dried Yogurt)</a></div>
+        <div class="col"><a href="freekeh.html" class="gallery-item">🍞 Taboon Bread</a></div>
+        <div class="col"><a href="freekeh.html" class="gallery-item">🥗 Local Vegetable Dishes</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map -->
+  <section id="map" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="mb-3">Where is Tubas?</h2>
+      <div class="ratio ratio-16x9 rounded overflow-hidden shadow-sm">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3385.190167509291!2d35.3692!3d32.3206!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151cf72a65f2a1ef%3A0x4c3d98efc6f69f72!2sTubas!5e0!3m2!1sen!2s!4v1690000000000"
+          allowfullscreen loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats (table) -->
+  <section id="stats" class="py-5">
+    <div class="container">
+      <h2 class="mb-3">Tubas Statistics</h2>
+      <div class="table-responsive">
+        <table class="table table-striped table-bordered align-middle">
+          <thead class="table-light">
+            <tr>
+              <th>Category</th>
+              <th>Value</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Population</td><td>Approx. 60,000</td></tr>
+            <tr><td>Elevation</td><td>~375 m</td></tr>
+            <tr><td>Main Crops</td><td>Wheat, Olives, Vegetables</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  
+  <div class="ticker">
+    <div class="container">
+      <div class="track">
+        📢 Announcement: Cultural events in Tubas this week | 🌾 News: Wheat harvest season begins in the Jordan Valley | 📰 Breaking: New project launched to support agriculture in Palestine
+      </div>
+    </div>
+  </div>
+
+  <!-- Landmarks -->
+  <section id="landmarks" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="mb-4">Landmarks in Tubas</h2>
+      <div class="row row-cols-1 row-cols-md-3 g-3">
+        <div class="col"><div class="p-3 bg-white rounded shadow-sm">⛲ Einun Spring</div></div>
+        <div class="col"><div class="p-3 bg-white rounded shadow-sm">⛰️ Mountains & Valleys</div></div>
+        <div class="col"><div class="p-3 bg-white rounded shadow-sm">🏡 Old Town Streets</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- History -->
+  <section id="history" class="py-5">
+    <div class="container">
+      <h2 class="mb-3">History of Tubas</h2>
+      <p class="mb-0">
+        Tubas is an ancient city with roots dating back to the Canaanite period. It played a significant role during the Roman and Ottoman eras and remains a vibrant Palestinian city today.
+      </p>
+    </div>
+  </section>
+
+  <!-- FAQ (Accordion) -->
+  <section id="faq" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="mb-3">FAQ</h2>
+      <div class="accordion" id="faqAccordion">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="q1">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#a1" aria-expanded="true" aria-controls="a1">
+              Is Tubas good for family trips?
+            </button>
+          </h2>
+          <div id="a1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">Yes, especially in spring and autumn.</div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="q2">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a2" aria-expanded="false" aria-controls="a2">
+              Do I need a guide?
+            </button>
+          </h2>
+          <div id="a2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">Recommended for off-road routes and local insights.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact (Form) -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <h2 class="mb-3">Contact</h2>
+      <!-- تمت إضافة id و novalidate فقط (لإيقاف رسائل المتصفح الإنجليزية) -->
+      <form id="contactForm" class="row g-3" novalidate>
+        <div class="col-md-6">
+          <input type="text" class="form-control" placeholder="Full Name" required>
+        </div>
+        <div class="col-md-6">
+          <input type="email" class="form-control" placeholder="Email" required>
+        </div>
+        <div class="col-12">
+          <textarea class="form-control" rows="4" placeholder="Your message..." required></textarea>
+        </div>
+        <div class="col-12 text-center">
+         <button type="button" id="sendBtn" class="btn btn-primary px-4">Send</button>
+
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4 bg-dark text-white-50">
+    <div class="container text-center">
+      <p class="mb-1">© 2025 Tubas Heritage Project</p>
+      <p class="mb-0">Follow us: 🌐 Facebook | Instagram | Twitter</p>
+    </div>
+  </footer>
+
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="jquery.min.js"></script>
+<script>
+  $(document).ready(function() {
+    alert("jQuery شغالة بنجاح!");
+  });
+</script>
+<script>
+$(function() {
+  $("#sendBtn").on("click", function(e) {
+    e.preventDefault();
+
+    console.clear();
+    console.log("Validation started…");
+
+    let valid = true;
+    const form   = $("#contactForm");
+    const nameEl = form.find("input[type='text']");
+    const emailEl= form.find("input[type='email']");
+    const msgEl  = form.find("textarea");
+
+    form.find(".error-msg").remove();
+    form.find(".is-invalid").removeClass("is-invalid");
+
+    const name    = nameEl.val().trim();
+    const email   = emailEl.val().trim();
+    const message = msgEl.val().trim();
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (name === "") {
+      nameEl.addClass("is-invalid")
+            .after("<div class='error-msg'>الاسم مطلوب</div>");
+      valid = false;
+    }
+
+    if (email === "") {
+      emailEl.addClass("is-invalid")
+             .after("<div class='error-msg'>الإيميل مطلوب</div>");
+      valid = false;
+    } else if (!emailPattern.test(email)) {
+      emailEl.addClass("is-invalid")
+             .after("<div class='error-msg'>أدخل إيميل صالح</div>");
+      valid = false;
+    }
+
+    if (message === "") {
+      msgEl.addClass("is-invalid")
+           .after("<div class='error-msg'>الرسالة مطلوبة</div>");
+      valid = false;
+    }
+
+    console.log("Validation result:", valid ? "OK" : "FAILED");
+
+    if (valid) {
+      alert("✅ تم إرسال الرسالة بنجاح!");
+      form[0].reset();
+    }
+  });
+
+  
+  $("#contactForm input, #contactForm textarea").on("input", function() {
+    $(this).removeClass("is-invalid");
+    const next = $(this).next(".error-msg");
+    if (next.length) next.remove();
+  });
+});
+</script>
+
+
+
+
+</body>
+</html>

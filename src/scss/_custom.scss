@@ -1,0 +1,62 @@
+
+.icon {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.gallery .gallery-item {
+  display: block;
+  padding: .75rem 1rem;
+  border-radius: .5rem;
+  background: #f8f9fa;
+  text-decoration: none;
+  color: #212529;
+  transition: transform .2s, box-shadow .2s;
+}
+.gallery .gallery-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 .25rem .5rem rgba(0,0,0,.08);
+}
+
+
+.hero {
+  background: url("/tubasBanner2.png") center/cover no-repeat; 
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 60px;
+  color: #fff;
+
+  text-shadow: 0 1px 2px rgba(0,0,0,.2);
+}
+.hero h2 {
+  font-size: 38px;
+  margin-bottom: 5px;
+}
+.hero h1 {
+  font-size: 92px;
+  font-weight: bold;
+  margin-top: -10px;
+}
+
+
+.ticker {
+  background: var(--bs-primary);
+  color: #fff;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.ticker .track {
+  display: inline-block;
+  padding: .5rem 0;
+  animation: slide-left 22s linear infinite;
+}
+@keyframes slide-left {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+
+.navbar-brand { font-weight: 700; letter-spacing: .5px; }
+.btn { border-radius: 1rem; }
